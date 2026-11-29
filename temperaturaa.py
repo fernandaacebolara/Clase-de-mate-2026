@@ -15,11 +15,7 @@ meses = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio',
 # Cargar y preparar los datos (solo ciudades de México, sin temperaturas vacías)
 @st.cache_data
 def cargar_datos():
-  datos = pd.read_csv('AmericaTemperaturesByCity.csv', encoding='latin-1')
-  datos = datos[datos['Country'] == 'Mexico'].dropna(subset=['AverageTemperature']).copy()
-  datos['dt'] = pd.to_datetime(datos['dt'])
-  datos['Year'] = datos['dt'].dt.year
-  datos['Month'] = datos['dt'].dt.month
+  datos = pd.read_csv('Temperaturas2.csv', encoding='latin-1')
   # Combinación ciudad-mes: cada ciudad tiene su propio patrón estacional
   datos['CityMonth'] = datos['City'] + '_' + datos['Month'].astype(str)
   return datos
