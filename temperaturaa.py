@@ -5,7 +5,7 @@ from sklearn.tree import DecisionTreeClassifier
 
 
 st.write(''' # Predicción de la temperatura de ciudades de México ''')
-st.image("MEXICO.jpg", caption="Temperatura promedio esperada en Acapulco, Acuña y Aguascalientes.")
+st.image("TEMPERATURA.jpg", caption="Temperatura promedio esperada en Acapulco, Acuña y Aguascalientes.")
 
 st.header('Datos de evaluación')
 
