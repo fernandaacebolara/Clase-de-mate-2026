@@ -6,7 +6,7 @@ from sklearn.linear_model import LinearRegression
 
 
 st.write(''' # Predicción de la eficiencia energética de una turbina eólica ''')
-st.image("EOLICA.jpeg", caption="La energía eólica aprovecha la fuerza del viento para generar electricidad limpia (ODS 7).")
+st.image("EOLICA.jpeg", caption="La energía eólica aprovecha la fuerza del viento para generar electricidad limpia.")
 
 st.header('Datos de evaluación')
 
